@@ -21,7 +21,7 @@
 
 Especialista em conectar **Arquitetura de Dados, Engenharia de Software e Inteligência Artificial** à estratégia de negócios em operações industriais e logísticas de grande escala. Experiência sólida na concepção de plataformas analíticas corporativas, governança de dados, integração de sistemas críticos (SAP, WMS/EWM, Chão de Fábrica) e liderança técnica de iniciativas de IA Generativa.
 
-* 🏆 **1º Lugar em Talentos IA GB (Grupo Boticário):** Multiplicadora e focal técnica de Inteligência Artificial, liderando capacitações, mentorias e aplicações corporativas integradas com **Gemini API** e **Google Apps Script**.
+* 🤖 **Liderança & Disseminação de IA:** Multiplicadora e focal técnica de Inteligência Artificial, liderando capacitações, mentorias e aplicações corporativas integradas com **Gemini API** e **Google Apps Script**.
 * 💰 **R$ 500 mil em custo evitado estimado:** Arquitetura e desenvolvimento de solução homologada com **Machine Learning e automação** para balanceamento de linhas de separação logística.
 * 🔑 **Governança & Sistemas Críticos:** Referência técnica como **Key User SAP ECC / S/4HANA** e **Key User de Dados**, atuando na validação de processos, integração de ambientes e qualidade de dados em centros de distribuição.
 
@@ -29,11 +29,11 @@ Especialista em conectar **Arquitetura de Dados, Engenharia de Software e Inteli
 
 ### 💼 Trajetória de Destaque
 
-* **Grupo Boticário** — *Analista de Dados e Planejamento Sênior*
+* **Grupo Boticário** — *Analista de Dados e Planejamento Sênior*  
   Arquitetura de pipelines analíticos e automações em **GCP, SQL e APIs** com entrega de insights inteligentes via Slack e e-mail. Atuação estratégica em **SAP S/4HANA, EWM, WMS e WCS** e mentoria técnica em projetos de IA.
-* **Pirelli** — *Industrial IT*
+* **Pirelli** — *Industrial IT*  
   Engenharia de integração entre chão de fábrica e sistemas corporativos em ambiente industrial crítico, trabalhando com **PLC, RFID**, redes industriais, supervisórios (**RSSQL, FTTM, RSLinx**), modelagem e rastreabilidade de dados.
-* **Ford Motor Company** — *Analista de Dados II & I*
+* **Ford Motor Company** — *Analista de Dados II & I*  
   Análise estatística, ETL/EDA e detecção de anomalias em dados de veículos conectados (**Python, R, Alteryx**), além da liderança de projetos multidisciplinares para padronização de indicadores e regras de negócio em P&D.
 
 ---
